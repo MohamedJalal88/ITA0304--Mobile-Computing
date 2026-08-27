@@ -1,7 +1,7 @@
 # ITA03 Mobile Computing Lab
 
-Student: Soumya S  
-Course: B.Tech Artificial Intelligence and Data Science  
+Student: Moahmed Jalal AG
+Course: B.Tech IT
 Subject: ITA03 Mobile Computing  
 
 ## Overview
